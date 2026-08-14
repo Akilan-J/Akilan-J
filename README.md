@@ -14,7 +14,7 @@ Looking for SDE roles — I like building things down to the bytes, not just the
 
 ### About me
 
-- 🎓 3rd/4th year CS undergrad, graduating 2027
+- 🎓 4th year CS undergrad, graduating 2027
 - 🛠️ Split focus: full-stack product builds and low-level systems work — I want both on record, not just one
 - ⚙️ Currently deep in a from-scratch Raft-replicated key-value store in Java — no frameworks, just `javac`
 - 📚 DSA practice is a daily habit, not a cram
