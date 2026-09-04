@@ -46,6 +46,4 @@ Next.js frontend, FastAPI backend, PostgreSQL storage, Gemini API integration fo
 
 <img src="https://streak-stats.demolab.com?user=Akilan-J&theme=tokyonight&hide_border=true" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Akilan-J&theme=tokyo-night&hide_border=true" width="100%" />
-
 </div>
