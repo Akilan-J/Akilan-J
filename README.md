@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<a href="https://akilan-j.github.io/"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=FF6A45&center=true&vCenter=true&width=640&lines=I+build+systems+down+to+the+bytes%2C+not+just+the+endpoints.;Raft-replicated+KV+store+in+plain+Java.;HNSW+vector+index+~200x+faster+than+brute+force.;Full-stack+AI+products+with+Next.js+%2B+FastAPI.;Open+to+SDE+roles+%E2%80%94+let's+talk!" alt="Typing intro" /></a>
+<a href="https://akilan-j.github.io/"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=FF6A45&center=true&vCenter=true&width=760&lines=I+build+systems+down+to+the+bytes.;Raft-replicated+KV+store+in+plain+Java.;HNSW+vector+index+~200x+faster+than+brute+force.;Full-stack+AI+products+with+Next.js+%2B+FastAPI.;Open+to+SDE+roles+%E2%80%94+let's+talk!" alt="Typing intro" /></a>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-akilan--j.github.io-FF6A45?style=for-the-badge&logo=googlechrome&logoColor=white)](https://akilan-j.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akilan-jayakumar-63178129a/)
