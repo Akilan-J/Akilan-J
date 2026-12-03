@@ -5,6 +5,7 @@
 **Final-year CS student @ Amrita Vishwa Vidyapeetham** · Class of 2027
 Looking for SDE roles — I like building things down to the bytes, not just the endpoints.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-akilan--j.github.io-FF6A45?style=flat-square&logo=googlechrome&logoColor=white)](https://akilan-j.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akilan-jayakumar-63178129a/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:akilansathya77@gmail.com)
 
